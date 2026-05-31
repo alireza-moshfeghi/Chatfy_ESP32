@@ -60,9 +60,9 @@ The ESP32 acts as a local web server, providing a chat interface accessible to a
 ## ⚙️ Installation & Setup
 
 1. **Clone or download** this repository:
-   \`\`\`bash
-   git clone https://github.com/yourusername/ChatRoom_ESP32.git
-   \`\`\`
+   ```bash
+   git clone https://github.com/alireza-moshfeghi/Chatfy_ESP32.git
+   ```
 2. **Open the project** in **Arduino IDE** or **PlatformIO**.  
 3. **Configure the following parameters** in the source code:
    - WiFi credentials for Station mode (optional)
