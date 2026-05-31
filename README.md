@@ -167,14 +167,6 @@ Inside the **ChatRoom Web Interface**, you can:
 
 ---
 
-## ⚠️ Disclaimer
-
-This project is intended **for educational, testing, and public space entertainment purposes only**.  
-It is **not encrypted** and should not be used for sharing sensitive or private information.  
-The creator is not responsible for any misuse of this system.
-
----
-
 ## 🧾 License
 
 This project is licensed under the **MIT License**.  
