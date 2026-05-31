@@ -78,7 +78,7 @@ The ESP32 acts as a local web server, providing a chat interface accessible to a
 After powering on, ChatRoom creates its own **Wi-Fi Access Point (AP)**.
 
 ### 🔹 Step 1 – Connect to the Access Point
-- **SSID:** \`Chat Room\`  
+- **SSID:** Chat Room  
 - **Password:** *(No password — open network!)*
 
 > ℹ️ **Note:** The access point is an **open network** with no password, so anyone can connect easily. No need to ask for WiFi credentials!
@@ -100,8 +100,8 @@ After powering on, ChatRoom creates its own **Wi-Fi Access Point (AP)**.
 To delete messages, manage users, or change settings:
 - Click on **Settings** or **Admin Panel**  
 - Use the following default credentials:
-  - **Username:** \`admin\`
-  - **Password:** \`admin\`
+  - **Username:** admin
+  - **Password:** admin
 
 > ⚠️ **Important Security Note:**  
 > For better security, **change your password after your first login** to prevent unauthorized access. You can do this from the Settings menu.
@@ -112,7 +112,7 @@ To delete messages, manage users, or change settings:
 
 Instead of using its own access point, ChatRoom can join an existing WiFi network (home, office, or coffee shop WiFi):
 
-1. Access the ESP32's AP mode first (\`Chat Room\` network)
+1. Access the ESP32's AP mode first (Chat Room network)
 2. Go to **Settings → WiFi Configuration**
 3. Enter your **existing WiFi SSID and password**
 4. The ESP32 will restart and connect to your network
@@ -138,8 +138,8 @@ Inside the **ChatRoom Web Interface**, you can:
 
 | Device | How to Connect |
 |--------|----------------|
-| **Smartphone** | Join \`Chat Room\` WiFi (open network) → Open browser → \`http://192.168.4.1\` |
-| **Laptop** | Join \`Chat Room\` WiFi → Open browser → \`http://192.168.4.1\` |
+| **Smartphone** | Join Chat Room WiFi (open network) → Open browser → http://192.168.4.1 |
+| **Laptop** | Join Chat Room WiFi → Open browser → http://192.168.4.1 |
 | **Tablet** | Same as smartphone |
 | **Multiple ESP32s** | Each creates its own separate chat room |
 
@@ -158,8 +158,8 @@ Inside the **ChatRoom Web Interface**, you can:
 
 ## 🔐 Security Notes
 
-- The access point \`Chat Room\` is an **open network** (no WiFi password) for easy connectivity  
-- Default admin credentials (\`admin / admin\`) are for **first-time setup only**  
+- The access point Chat Room is an **open network** (no WiFi password) for easy connectivity  
+- Default admin credentials (admin / admin) are for **first-time setup only**  
 - ⚠️ **Always change the admin password after first login**  
 - Room passwords are optional but recommended for private events  
 - Messages are **not encrypted** — use for public/non-sensitive conversations only  
